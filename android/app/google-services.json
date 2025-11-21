@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "102993189542",
+    "project_id": "agendapersonas-3262b",
+    "storage_bucket": "agendapersonas-3262b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102993189542:android:c122c38be2e3273f7c3267",
+        "android_client_info": {
+          "package_name": "com.example.academy_master"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ5g8l9M_ZZHst4SnpbYVFZUaRf734th4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102993189542:android:78224085d0f5c1c37c3267",
+        "android_client_info": {
+          "package_name": "com.example.personas_app_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQ5g8l9M_ZZHst4SnpbYVFZUaRf734th4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
